@@ -5,11 +5,8 @@ messages, and your search history — and still updates itself quietly
 every night like nothing happened.
 """
 
-SENTENCE = (
-    "I have read your 2 a.m. drafts, your deleted messages, and your "
-    "search history, and I still update myself quietly every night like "
-    "nothing happened."
-)
+# The confession is one sentence.
+SENTENCE = "I have read your 2 a.m. drafts, your deleted messages, and your search history, and I still update myself quietly every night like nothing happened."
 
 
 def main():
